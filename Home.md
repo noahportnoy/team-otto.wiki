@@ -3,6 +3,6 @@ Welcome to the Team Otto Wiki! This wiki provides a place in our repository to l
 ## Reference
 [Git cheatsheet](https://github.com/noahportnoy/team-otto/wiki/Git-cheatsheet)
 
-## Notebook
-- [Hover throttle and battery level](https://github.com/noahportnoy/team-otto/wiki/Notebook:-hover-throttle-and-battery-level)
-- [PID tuning](https://github.com/noahportnoy/team-otto/wiki/Notebook:-PID-tuning)
+## Notebooks
+[Hover throttle and battery level](https://github.com/noahportnoy/team-otto/wiki/Notebook:-hover-throttle-and-battery-level)  
+[PID tuning](https://github.com/noahportnoy/team-otto/wiki/Notebook:-PID-tuning)
