@@ -1,3 +1,8 @@
+## PID tuning guides
+
+[Wikipedia](http://en.wikipedia.org/wiki/PID_controller#Loop_tuning)  
+[UMichigan Engineering](https://controls.engin.umich.edu/wiki/index.php/PIDTuningClassical)
+
 ## Altitude hold PID tuning
 
 Kp | Ki | Kd | Imax | Stability | Recovery | Convergence | Battery level | Comments | Date
