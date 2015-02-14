@@ -1,5 +1,3 @@
-# Git cheatsheet
-
 This reference is non-exhaustive. For more information, I encourage you to look at Git's documentation or do some research online.
 
 
