@@ -1,4 +1,4 @@
-[Home](https://github.com/noahportnoy/team-otto/wiki)
+[**Home**](https://github.com/noahportnoy/team-otto/wiki)
 
 **References**
 
