@@ -6,5 +6,5 @@
 
 **Notebooks**
 
-* [[Notebook: hover throttle and battery level]]
-* [[Notebook: PID tuning]]
+* [[Hover throttle and battery level]]
+* [[PID tuning]]
