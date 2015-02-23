@@ -1,0 +1,9 @@
+Primitive GPS hold:
+-Simply map pitch and roll commands to long and lat error using the yaw rotation matrix
+-NOTE: If yaw is off from North then it will not operate properly (as expected)
+     
+-Using heading as the rotation matrix input did not seem to change things.
+
+
+
+
