@@ -8,3 +8,4 @@
 
 * [[Hover throttle and battery level]]
 * [[PID tuning]]
+* [[GPS Hold Navigation]]
