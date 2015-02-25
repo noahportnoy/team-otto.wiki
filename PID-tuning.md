@@ -5,9 +5,14 @@
 
 ## Altitude hold PID tuning
 
-Kp | Ki | Kd | Imax | Stability | Recovery | Convergence | Battery level | Comments | Date
---- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | ---
-0.6 | 0.1 | 0 | 100 | good | very poor | pretty good | good | | 2/14/15
-0.6 | 0.4 | 0 | 100 | pretty good | very poor | pretty good | good | | 2/14/15
-0.6 | 0.8 | 0 | 100 | pretty good | somewhat poor | fair | fair | some initial overshoot of desired altitude | 2/14/15
-0.6 | 1.2 | 0 | 100 | fair - some slow oscillations | mediocre | poor | poor | not reliable due to insufficient hover throttle. | 2/14/15
+Kp | Ki | Imax | Kd | Kd type | Stability | Recovery | Convergence | Altitude tendency | Battery level | Date
+--- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | ---
+0.6 | 0.1 | 100 | 0 | n/a | good | very poor | pretty good | | good | 2/14/15
+0.6 | 0.4 | 100 | 0 | n/a | pretty good | very poor | pretty good | | good | 2/14/15
+0.6 | 0.8 | 100 | 0 | n/a | pretty good | somewhat poor | fair | mid-high | fair | 2/14/15
+0.6 | 1.2 | 100 | 0 | n/a | fair | fair | poor | | poor | 2/14/15
+6 | 0.4 | 20 | 0 | n/a | n/a | n/a | poor | too high | good | 2/24/15
+6 | 0.8 | 20 | 0.8 | climb_rate | poor | good | fair | low-high | good | 2/24/15
+6 | 0.8 | 20 | 1.6 | climb_rate | poor | somewhat poor | poor | 0.1-0.7m | fair | 2/24/15
+6 | 0.8 | 20 | 0.8 | built_in | pretty good | good | very poor | low | fair | 2/24/15
+6 | 0.8 | 20 | 0.8 | built_in | pretty good | good | very poor | low | poor | 2/24/15
