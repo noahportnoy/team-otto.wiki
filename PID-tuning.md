@@ -19,10 +19,10 @@ Kp | Ki | Imax | Kd | Kd type | Stability | Recovery | Convergence | Altitude te
 6 | 1.2 | 20 | 0.8 | built_in | somewhat poor | poor | poor | low | good | 2/25/15
 0.75 | 1.5 | 5 | 6 | built_in | poor | somewhat poor | somewhat poor | low | good | 2/25/15
 0.75 | 1.5 | 5 | 9 | built_in | poor | poor | poor | low | good | 2/25/15
-8 | 1.5 | 20 | 1.5 | built_in | poor | very good | very poor | low-high | good | 2/25/15
+8 | 1.5 | 20 | 1.5 | built_in | poor | very good | very poor | too low-too high | good | 2/25/15
 8 | 1.5 | 20 | 3 | built_in | fair | good | somewhat poor | low-high | fair | 2/25/15
 8 | 1.5 | 20 | 6 | built_in | good | good | fair | low-high | fair | 2/25/15
-8 | 1.5 | 20 | 9 | built_in | good | good | good | low-high | poor | 2/25/15
+**8** | **1.5** | **20** | **9** | **built_in** | **good** | **good** | **good** | **low-high** | **poor** | **2/25/15**
 6 | 1.5 | 20 | 9 | built_in | fair | fair | fair | low-high | good | 2/25/15
 10 | 1.5 | 20 | 9 | built_in | fair | | | low | fair | 2/25/15
 8 | 1.5 | 20 | 12 | built_in | fair | | | | fair | 2/25/15
