@@ -86,7 +86,7 @@ OR
 First switch to master: `git checkout master`  
 Then merge the feature branch: `git merge feature/foo`  
 
-**Push a branch to remote and start tracking it (tracking means `git push and git pull will work for that branch)**  
+**Push a branch to remote and start tracking it (tracking means `git push` and `git pull` will work for that branch)**  
 `git push –u origin feature/foo`
 
 **Deleting a branch after you’re done**  
